@@ -1,3 +1,0 @@
-- Tampilan baru Soft Minimalist
-- Tambah fitur Kalender Bulanan & Pengulangan Fleksibel
-- Perbaikan posisi tombol + Tugas
