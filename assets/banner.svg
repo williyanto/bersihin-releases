@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11141B"/>
+      <stop offset="55%" stop-color="#161C2C"/>
+      <stop offset="100%" stop-color="#1B2540"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 70) rotate(20) scale(460 260)">
+      <stop offset="0%" stop-color="#4F6EF7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4F6EF7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 270) rotate(-15) scale(360 220)">
+      <stop offset="0%" stop-color="#4DD499" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4DD499" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B7BFF"/>
+      <stop offset="100%" stop-color="#3F5CE8"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="196" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F6EF7"/>
+      <stop offset="100%" stop-color="#839DFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#bg)" stroke="#28303F" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#glow2)"/>
+
+  <!-- Subtle Grid Dots -->
+  <g fill="#94A3B8" fill-opacity="0.08">
+    <circle cx="720" cy="48" r="2"/><circle cx="752" cy="48" r="2"/><circle cx="784" cy="48" r="2"/><circle cx="816" cy="48" r="2"/>
+    <circle cx="720" cy="80" r="2"/><circle cx="752" cy="80" r="2"/><circle cx="784" cy="80" r="2"/><circle cx="816" cy="80" r="2"/>
+    <circle cx="720" cy="112" r="2"/><circle cx="752" cy="112" r="2"/><circle cx="784" cy="112" r="2"/><circle cx="816" cy="112" r="2"/>
+  </g>
+
+  <!-- Left Brand Block -->
+  <g transform="translate(76, 86)">
+    <!-- App Icon -->
+    <rect x="0" y="0" width="68" height="68" rx="18" fill="url(#iconBg)"/>
+    <g transform="translate(18, 18) scale(1.33)" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M3 10.5L12 3l9 7.5"/>
+      <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+      <path d="M9 21v-6h6v6"/>
+    </g>
+
+    <!-- Title & Tagline -->
+    <text x="90" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Bersih.In</text>
+    <text x="90" y="64" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Pengingat &amp; Pelacak Kebersihan Rumah</text>
+
+    <!-- Minimal Feature Pills -->
+    <g transform="translate(0, 102)">
+      <rect x="0" y="0" width="136" height="32" rx="16" fill="#1E2638" stroke="#2D374E" stroke-width="1"/>
+      <circle cx="18" cy="16" r="4" fill="#839DFF"/>
+      <text x="30" y="21" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Soft Minimalist</text>
+
+      <rect x="148" y="0" width="144" height="32" rx="16" fill="#1E2638" stroke="#2D374E" stroke-width="1"/>
+      <circle cx="166" cy="16" r="4" fill="#4DD499"/>
+      <text x="178" y="21" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Kalender &amp; Streak</text>
+
+      <rect x="304" y="0" width="142" height="32" rx="16" fill="#1E2638" stroke="#2D374E" stroke-width="1"/>
+      <circle cx="322" cy="16" r="4" fill="#F5B851"/>
+      <text x="334" y="21" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Android Release</text>
+    </g>
+  </g>
+
+  <!-- Right Minimalist Dashboard Preview Card -->
+  <g transform="translate(790, 56)">
+    <rect x="0" y="0" width="334" height="208" rx="20" fill="#191E28" stroke="#28303F" stroke-width="1.2"/>
+
+    <!-- Header inside preview -->
+    <text x="24" y="36" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Ringkasan Hari Ini</text>
+    <rect x="248" y="20" width="62" height="22" rx="11" fill="#168A5B" fill-opacity="0.2"/>
+    <text x="261" y="35" fill="#4DD499" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">80%</text>
+
+    <!-- Progress bar -->
+    <rect x="24" y="54" width="286" height="7" rx="3.5" fill="#232A36"/>
+    <rect x="24" y="54" width="228" height="7" rx="3.5" fill="url(#barGrad)"/>
+
+    <!-- Task Row 1 (Done) -->
+    <rect x="24" y="80" width="286" height="34" rx="10" fill="#202736"/>
+    <circle cx="42" cy="97" r="7" fill="#4DD499" fill-opacity="0.2" stroke="#4DD499" stroke-width="1.5"/>
+    <path d="M39 97l2 2 4-4" stroke="#4DD499" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="58" y="101" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Sapu &amp; Pel Ruang Tamu</text>
+    <text x="260" y="101" fill="#4DD499" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Selesai</text>
+
+    <!-- Task Row 2 (Scheduled) -->
+    <rect x="24" y="122" width="286" height="34" rx="10" fill="#202736"/>
+    <circle cx="42" cy="139" r="7" fill="#4F6EF7" fill-opacity="0.2" stroke="#839DFF" stroke-width="1.5"/>
+    <text x="58" y="143" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Bersihkan Dapur &amp; Wastafel</text>
+    <text x="256" y="143" fill="#839DFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Hari Ini</text>
+
+    <!-- Footer Legend -->
+    <g transform="translate(24, 174)">
+      <circle cx="5" cy="5" r="3.5" fill="#4DD499"/>
+      <text x="15" y="9" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11">Selesai</text>
+
+      <circle cx="78" cy="5" r="3.5" fill="#839DFF"/>
+      <text x="88" y="9" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11">Terjadwal</text>
+
+      <circle cx="164" cy="5" r="3.5" fill="#F4837B"/>
+      <text x="174" y="9" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11">Terlambat</text>
+    </g>
+  </g>
+</svg>
